@@ -1,1 +1,1 @@
-{"fetched_at":"2026-11-30T10:01:02+00:00","opensky_time":1796032860,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
+{"fetched_at":"2026-11-30T10:05:58+00:00","opensky_time":1796033148,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c00eb0","callsign":"ROU1962","country":"Canada","lat":48.3721,"lon":-89.3139,"alt_m":0,"on_ground":false,"velocity_ms":1.0,"heading_deg":87.2,"vertical_rate_ms":null,"squawk":null,"category":"low"}]}
