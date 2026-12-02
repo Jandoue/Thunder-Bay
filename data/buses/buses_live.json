@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-02T10:41:06+00:00","feed_timestamp":1796208065,"buses":[]}
+{"fetched_at":"2026-12-02T10:46:06+00:00","feed_timestamp":1796208360,"buses":[{"id":"3420100236","route":"11","lat":48.41646,"lon":-89.23743,"heading_deg":null,"speed_ms":0.0,"status":"in_transit","stop_id":"1121"},{"id":"3420100178","route":"1","lat":48.3992,"lon":-89.24029,"heading_deg":143.2,"speed_ms":13.3,"status":"in_transit","stop_id":"1019"},{"id":"3420100249","route":"17","lat":48.4178,"lon":-89.2375,"heading_deg":null,"speed_ms":0.0,"status":"in_transit","stop_id":"1121"}]}
