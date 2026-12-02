@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-02T06:21:06+00:00","opensky_time":1796192457,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
+{"fetched_at":"2026-12-02T06:26:05+00:00","opensky_time":1796192758,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c01696","callsign":"PHX594","country":"Canada","lat":48.3711,"lon":-89.3289,"alt_m":0,"on_ground":true,"velocity_ms":5.9,"heading_deg":351.6,"vertical_rate_ms":null,"squawk":null,"category":"ground"}]}
