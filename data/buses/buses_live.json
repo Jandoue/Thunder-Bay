@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-03T05:26:07+00:00","feed_timestamp":1796275565,"buses":[{"id":"3420100226","route":"3M","lat":48.3825,"lon":-89.24613,"heading_deg":null,"speed_ms":0.0,"status":"stopped","stop_id":"1019"}]}
+{"fetched_at":"2026-12-03T05:31:07+00:00","feed_timestamp":1796275866,"buses":[{"id":"3420100226","route":"3M","lat":48.39245,"lon":-89.24545,"heading_deg":359.9,"speed_ms":13.6,"status":"in_transit","stop_id":"1753"}]}
