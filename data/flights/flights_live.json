@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-04T08:20:12+00:00","opensky_time":1796372409,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c052e1","callsign":"CGFKA","country":"Canada","lat":48.3755,"lon":-89.3236,"alt_m":0,"on_ground":true,"velocity_ms":0,"heading_deg":81.6,"vertical_rate_ms":null,"squawk":null,"category":"ground"}]}
+{"fetched_at":"2026-12-04T08:25:11+00:00","opensky_time":1796372709,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
