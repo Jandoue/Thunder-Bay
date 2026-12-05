@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-05T06:35:16+00:00","opensky_time":1796452507,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c06017","callsign":"PHX370","country":"Canada","lat":48.3727,"lon":-89.3135,"alt_m":0,"on_ground":true,"velocity_ms":5.9,"heading_deg":216.6,"vertical_rate_ms":null,"squawk":"0672","category":"ground"}]}
+{"fetched_at":"2026-12-05T06:40:11+00:00","opensky_time":1796452807,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
