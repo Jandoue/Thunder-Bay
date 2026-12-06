@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-06T13:50:33+00:00","opensky_time":1796565029,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
+{"fetched_at":"2026-12-06T13:55:33+00:00","opensky_time":1796565330,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c06189","callsign":"POE481","country":"Canada","lat":48.1418,"lon":-89.0952,"alt_m":10973.0,"on_ground":false,"velocity_ms":191.7,"heading_deg":296.3,"vertical_rate_ms":0.3,"squawk":"6350","category":"cruise","path":[[47.5065,-87.2369],[48.1396,-89.0885]]}]}
