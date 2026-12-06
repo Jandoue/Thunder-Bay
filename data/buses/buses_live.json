@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-06T05:25:35+00:00","feed_timestamp":1796534730,"buses":[]}
+{"fetched_at":"2026-12-06T05:30:35+00:00","feed_timestamp":1796535031,"buses":[{"id":"3420100177","route":"3M","lat":48.39783,"lon":-89.24545,"heading_deg":0.2,"speed_ms":12.2,"status":"in_transit","stop_id":"1755"}]}
