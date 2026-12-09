@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-09T06:00:25+00:00","opensky_time":1796796018,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c08354","callsign":"CGXTB","country":"Canada","lat":48.3736,"lon":-89.3193,"alt_m":0,"on_ground":true,"velocity_ms":12.3,"heading_deg":70.3,"vertical_rate_ms":null,"squawk":"5143","category":"ground"}]}
+{"fetched_at":"2026-12-09T06:05:21+00:00","opensky_time":1796796317,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
