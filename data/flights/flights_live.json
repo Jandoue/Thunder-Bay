@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-11T12:30:20+00:00","opensky_time":1796992215,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c03ca7","callsign":"MAL8060","country":"Canada","lat":48.3684,"lon":-89.3172,"alt_m":0,"on_ground":true,"velocity_ms":7.5,"heading_deg":33.8,"vertical_rate_ms":null,"squawk":null,"category":"ground"}]}
+{"fetched_at":"2026-12-11T12:35:22+00:00","opensky_time":1796992517,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
