@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-15T08:00:23+00:00","opensky_time":1797321621,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c08044","callsign":"CGWOX","country":"Canada","lat":48.3734,"lon":-89.312,"alt_m":0,"on_ground":true,"velocity_ms":6.4,"heading_deg":104.1,"vertical_rate_ms":null,"squawk":"5155","category":"ground"}]}
+{"fetched_at":"2026-12-15T08:05:30+00:00","opensky_time":1797321920,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
