@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-15T09:25:55+00:00","opensky_time":1797326742,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
+{"fetched_at":"2026-12-15T09:30:55+00:00","opensky_time":1797327042,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c073f4","callsign":"PUL110","country":"Canada","lat":48.3766,"lon":-89.3064,"alt_m":0,"on_ground":true,"velocity_ms":7.2,"heading_deg":253.1,"vertical_rate_ms":null,"squawk":null,"category":"ground"}]}
