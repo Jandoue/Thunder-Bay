@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-15T11:55:55+00:00","opensky_time":1797335748,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c035f3","callsign":"CAV586","country":"Canada","lat":48.3745,"lon":-89.315,"alt_m":0,"on_ground":true,"velocity_ms":24.2,"heading_deg":253.1,"vertical_rate_ms":null,"squawk":"5160","category":"ground"}]}
+{"fetched_at":"2026-12-15T12:00:54+00:00","opensky_time":1797336050,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
