@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-16T09:31:00+00:00","opensky_time":1797413455,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c073f0","callsign":"PUL107","country":"Canada","lat":48.3762,"lon":-89.3181,"alt_m":0,"on_ground":true,"velocity_ms":5.4,"heading_deg":345.9,"vertical_rate_ms":null,"squawk":"4151","category":"ground"}]}
+{"fetched_at":"2026-12-16T09:36:00+00:00","opensky_time":1797413742,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
