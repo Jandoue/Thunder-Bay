@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-19T19:00:57+00:00","opensky_time":1797706848,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c03b2d","callsign":"CFWKQ","country":"Canada","lat":48.3758,"lon":-89.3218,"alt_m":0,"on_ground":true,"velocity_ms":1.0,"heading_deg":331.9,"vertical_rate_ms":null,"squawk":"2771","category":"ground"}]}
+{"fetched_at":"2026-12-19T19:05:44+00:00","opensky_time":1797707137,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
