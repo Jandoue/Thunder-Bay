@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-19T08:00:44+00:00","opensky_time":1797667242,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c06ab2","callsign":"WSG1610","country":"Canada","lat":48.3726,"lon":-89.3232,"alt_m":0,"on_ground":true,"velocity_ms":14.9,"heading_deg":241.9,"vertical_rate_ms":null,"squawk":"4031","category":"ground"}]}
+{"fetched_at":"2026-12-19T08:05:44+00:00","opensky_time":1797667542,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
