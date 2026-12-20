@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-20T06:35:44+00:00","opensky_time":1797748536,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c03a1e","callsign":"AB464","country":"Canada","lat":48.3755,"lon":-89.3235,"alt_m":0,"on_ground":true,"velocity_ms":0.1,"heading_deg":70.3,"vertical_rate_ms":null,"squawk":"2010","category":"ground"}]}
+{"fetched_at":"2026-12-20T06:40:42+00:00","opensky_time":1797748831,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
