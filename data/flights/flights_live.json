@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-24T12:05:42+00:00","opensky_time":1798113933,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c05e9d","callsign":"PAG370","country":"Canada","lat":48.3714,"lon":-89.3134,"alt_m":0,"on_ground":false,"velocity_ms":0.6,"heading_deg":250.3,"vertical_rate_ms":null,"squawk":null,"category":"low"}]}
+{"fetched_at":"2026-12-24T12:10:45+00:00","opensky_time":1798114243,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
