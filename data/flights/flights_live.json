@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-24T12:50:43+00:00","opensky_time":1798116635,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
+{"fetched_at":"2026-12-24T12:55:44+00:00","opensky_time":1798116933,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"06a0db","callsign":"QTR90Y","country":"Qatar","lat":48.6035,"lon":-89.9249,"alt_m":10973.0,"on_ground":false,"velocity_ms":245.0,"heading_deg":221.2,"vertical_rate_ms":0,"squawk":"0743","category":"cruise","path":[[49.6129,-88.5476],[48.5952,-89.9358]]}]}
