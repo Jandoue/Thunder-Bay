@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-26T16:30:45+00:00","opensky_time":1798302634,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
+{"fetched_at":"2026-12-26T16:35:26+00:00","opensky_time":1798302919,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c01a6a","callsign":"CFKAB","country":"Canada","lat":48.3681,"lon":-89.3379,"alt_m":457.0,"on_ground":false,"velocity_ms":47.7,"heading_deg":240.9,"vertical_rate_ms":7.5,"squawk":null,"category":"low","path":[[48.3715,-89.3272],[48.3702,-89.3316],[48.3688,-89.336]]}]}
