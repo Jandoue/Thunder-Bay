@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-26T15:50:27+00:00","opensky_time":1798300223,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
+{"fetched_at":"2026-12-26T15:55:26+00:00","opensky_time":1798300523,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c054d1","callsign":"THU880","country":"Canada","lat":48.3686,"lon":-89.3384,"alt_m":328.0,"on_ground":false,"velocity_ms":63.7,"heading_deg":248.2,"vertical_rate_ms":7.2,"squawk":null,"category":"low","path":[[48.3705,-89.3314],[48.3688,-89.3376]]}]}
