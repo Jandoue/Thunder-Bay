@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-27T14:35:27+00:00","opensky_time":1798382123,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
+{"fetched_at":"2026-12-27T14:40:26+00:00","opensky_time":1798382424,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c01a6a","callsign":null,"country":"Canada","lat":48.3746,"lon":-89.3228,"alt_m":0,"on_ground":false,"velocity_ms":3.3,"heading_deg":151.9,"vertical_rate_ms":null,"squawk":"6035","category":"low"}]}
