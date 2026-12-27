@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-27T12:15:24+00:00","opensky_time":1798373719,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
+{"fetched_at":"2026-12-27T12:20:26+00:00","opensky_time":1798374022,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c08565","callsign":"CGYNK","country":"Canada","lat":48.7119,"lon":-89.9459,"alt_m":1600.0,"on_ground":false,"velocity_ms":83.8,"heading_deg":122.7,"vertical_rate_ms":0,"squawk":null,"category":"low","path":[[48.7584,-90.0564],[48.7119,-89.9459]]}]}
