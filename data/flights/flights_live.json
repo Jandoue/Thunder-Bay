@@ -1,1 +1,1 @@
-{"fetched_at":"2026-12-30T06:25:33+00:00","opensky_time":1798611927,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c060ba","callsign":"POE225","country":"Canada","lat":48.3726,"lon":-89.3124,"alt_m":0,"on_ground":true,"velocity_ms":0.3,"heading_deg":137.8,"vertical_rate_ms":null,"squawk":"2333","category":"ground"}]}
+{"fetched_at":"2026-12-30T06:30:40+00:00","opensky_time":1798612236,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
