@@ -1,1 +1,1 @@
-{"fetched_at":"2027-01-01T14:10:35+00:00","opensky_time":1798812632,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
+{"fetched_at":"2027-01-01T14:15:34+00:00","opensky_time":1798812927,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c052b3","callsign":"WJA629","country":"Canada","lat":48.0988,"lon":-88.8762,"alt_m":10973.0,"on_ground":false,"velocity_ms":208.7,"heading_deg":296.8,"vertical_rate_ms":0,"squawk":"0546","category":"cruise","path":[[47.3755,-86.824],[48.0952,-88.8656]]}]}
