@@ -1,1 +1,1 @@
-{"fetched_at":"2027-01-01T05:35:33+00:00","opensky_time":1798781716,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c06486","callsign":"CGMBT","country":"Canada","lat":48.7104,"lon":-89.5593,"alt_m":12192,"on_ground":false,"velocity_ms":199.3,"heading_deg":283.9,"vertical_rate_ms":-0.3,"squawk":"0634","category":"cruise","path":[[48.435,-87.9477],[48.7163,-89.5958]]}]}
+{"fetched_at":"2027-01-01T05:40:32+00:00","opensky_time":1798782026,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
