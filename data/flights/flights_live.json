@@ -1,1 +1,1 @@
-{"fetched_at":"2027-01-02T06:45:33+00:00","opensky_time":1798872322,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[{"icao24":"c08811","callsign":"THU870","country":"Canada","lat":48.3721,"lon":-89.3171,"alt_m":0,"on_ground":true,"velocity_ms":2.8,"heading_deg":149.1,"vertical_rate_ms":null,"squawk":"5751","category":"ground"}]}
+{"fetched_at":"2027-01-02T06:50:33+00:00","opensky_time":1798872624,"bbox":{"lamin":47.95,"lomin":-90.05,"lamax":48.85,"lomax":-88.55},"aircraft":[]}
