@@ -1,1 +1,1 @@
-{"fetched_at":"2027-01-02T10:35:35+00:00","feed_timestamp":1798886133,"buses":[]}
+{"fetched_at":"2027-01-02T10:40:33+00:00","feed_timestamp":1798886428,"buses":[{"id":"3420100231","route":"5","lat":48.41721,"lon":-89.2378,"heading_deg":null,"speed_ms":0.0,"status":"in_transit","stop_id":"1269"}]}
